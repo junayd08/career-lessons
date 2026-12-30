@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Page One. Created by Junaid Chinnakotla, 2026. -->
+<meta name="author" content="Junaid Chinnakotla">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page One V3</title>
@@ -28,7 +30,7 @@ nav .logo{font:700 20px Show,Arial;letter-spacing:-.03em;margin-right:auto;paddi
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#home" aria-label="Page One, home"><i></i><span>Page One</span></a><a href="#home">Town</a><a href="#play">Practice</a><a href="#jobs">Jobs</a><a href="#build">Build</a><a href="#learn">Notebook</a><a href="#homework">Homework</a><button id="lang" lang="es" data-notr>Español</button></div></nav>
+<nav><div class="wrap"><a class="logo" href="#home" aria-label="Page One, home"><i></i><span>Page One</span><small id="sig" data-notr>Created by Junaid Chinnakotla, 2026</small></a><a href="#home">Town</a><a href="#play">Practice</a><a href="#jobs">Jobs</a><a href="#build">Build</a><a href="#learn">Notebook</a><a href="#homework">Homework</a><button id="lang" lang="es" data-notr>Español</button></div></nav>
 <main>
 
 <!-- TOWN -->
@@ -175,7 +177,7 @@ body.full{overflow:hidden}#town{position:relative;height:calc(100dvh - 61px);min
 <li><b>Does a game teach, or just entertain?</b><p>A review of 19 studies found a small, steady gain in learning (g = 0.49), with weaker evidence on motivation (<a href="https://link.springer.com/article/10.1007/s10648-019-09498-w">Sailer and Homner</a>). So points stay small and the product is a real resume.</p></li></ul></div>
 </section>
 </main>
-<aside id="swapbox" class="pnl" hidden aria-label="Swap seats"></aside><footer><div class="wrap"><span>Page One</span><a href="#teach">For teachers</a></div></footer>
+<aside id="swapbox" class="pnl" hidden aria-label="Swap seats"></aside><footer><div class="wrap"><span data-notr>Created by Junaid Chinnakotla, 2026</span><a href="#teach">For teachers</a></div></footer>
 <button id="wb" aria-label="Word bank" aria-expanded="false" title="Word bank"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 5h32a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H21l-10 8v-8H8a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5z" fill="currentColor"/><path d="M24 15c-3-2.500-7-3-12-2.500v17c5-.5 9 0 12 2.500 3-2.500 7-3 12-2.500v-17c-5-.5-9 0-12 2.500zM24 15v17" fill="none" stroke="#c4111d" stroke-width="2.600" stroke-linejoin="round"/></svg></button><aside id="wbp" role="dialog" aria-label="Word bank" tabindex="-1" hidden></aside>
 <dialog id="again" aria-labelledby="agt"><h2 id="agt"></h2><p id="agp"></p><div class="row" id="agb"></div></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
@@ -4814,4 +4816,4 @@ const sure=()=>{$('#agt').textContent='Start new?';$('#agp').textContent='This e
 D.addEventListener('close',mark);if((t(cv.name)||tw.done.meet)&&!seen()&&location.hash!=='#teach'){ask();D.showModal()}}
 
 </script>
-</body></html>
+<style>#sig{font:400 13px Arial,sans-serif;color:#333;letter-spacing:0;margin-left:6px;white-space:nowrap}@media(max-width:1000px){#sig{display:none}}</style></body></html>
